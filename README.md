@@ -4,7 +4,7 @@
 
  
 
- [![Github](https://img.shields.io/badge/Github-525252?style=for-the-badge&logo=github)](https://github.com/DH-Alamin)
+ [![Github]([https://img.shields.io/badge/Github-525252?style=for-the-badge&logo=github](https://github.com/account))](https://www.facebook.com/bijoy.csb)
 
 </h3>
 
